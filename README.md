@@ -1,2 +1,7 @@
-# mihrab-support
-Privacy policy and support for Mihrāb, a prayer times app for iPhone and Apple Watch.
+# Mihrāb
+
+[Website](https://h4nk24rfvt-debug.github.io/mihrab-support/) · [Privacy Policy](https://h4nk24rfvt-debug.github.io/mihrab-support/privacy/) · [Support](https://h4nk24rfvt-debug.github.io/mihrab-support/support/)
+
+For support and privacy questions, email Mihrāb Development at [mihrabapp@icloud.com](mailto:mihrabapp@icloud.com). Please keep personal information out of public issues.
+
+The included Ubuntu fonts are copyright 2011 Canonical Ltd. and distributed under the [Ubuntu Font Licence](assets/UFL.txt).

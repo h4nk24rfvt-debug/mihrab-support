@@ -1,0 +1,110 @@
+@font-face{font-family:Ubuntu;src:url("assets/Ubuntu-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Ubuntu;src:url("assets/Ubuntu-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root {
+  --forest:#1e3c32;
+  --cream:#f6efde;
+  --brass:#d8b46b;
+  --sage:#c9d6be;
+  --ink:#193d32;
+  --body:#344f44;
+  --accent:#795516;
+  --line:rgba(30,60,50,.2);
+}
+* {box-sizing:border-box}
+body {margin:0;background:var(--cream);color:var(--body);font:1.075rem/1.68 Ubuntu,system-ui,sans-serif;overflow-wrap:anywhere}
+a {color:var(--accent);text-underline-offset:.22em;text-decoration-thickness:.08em}
+a:hover {text-decoration-thickness:.14em}
+:focus-visible {outline:3px solid currentColor;outline-offset:5px;border-radius:3px}
+.skip {position:absolute;top:8px;left:10px;transform:translateY(-170%);padding:.55em 1em;background:var(--cream);z-index:1}
+.skip:focus {transform:none}
+.wrap {width:min(1080px,89%);margin-inline:auto}
+header,.hero,footer {background:var(--forest);color:var(--cream)}
+.bar,.brand,.bar nav,.bar nav a,.contact {display:flex;align-items:center}
+.bar {justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header .bar {padding-block:1.1rem;border-bottom:1px solid #d8b46b4a}
+.brand,.bar nav a,.contact {color:inherit;text-decoration:none;min-height:44px}
+.brand {font-size:1.62rem;letter-spacing:-.04em;font-weight:700;gap:.52rem}
+.brand img {border-radius:24%}
+.bar nav {gap:clamp(1rem,3vw,2.3rem);flex-wrap:wrap}
+.bar nav a[aria-current],.bar nav a:hover {color:var(--brass);text-decoration:underline;text-underline-offset:.48em}
+h1,h2,p {margin:0}
+h1 {font-size:clamp(2.6rem,6.1vw,4.85rem);line-height:1.06;letter-spacing:-.045em}
+h2 {font-size:clamp(1.45rem,3vw,1.95rem);line-height:1.2;color:var(--ink);letter-spacing:-.025em}
+.eyebrow {color:var(--brass);font-size:.83rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin-bottom:1.25rem}
+.lead {font-size:clamp(1.12rem,2.3vw,1.38rem);line-height:1.5;margin-top:1.3rem;color:var(--sage);max-width:47rem}
+.date {margin-top:1.6rem;font-size:.97rem}
+.intro {display:grid;grid-template-columns:1.37fr 1fr;align-items:center;gap:5%;padding-block:clamp(3rem,6vw,5rem)}
+.intro .lead {max-width:30rem}
+.arch {display:block;color:var(--brass);width:100%;max-width:26rem;justify-self:end}
+.choices {display:grid;grid-template-columns:repeat(2,1fr);padding-block:clamp(2.4rem,5vw,4rem)}
+.choices a {padding-right:12%;text-decoration:none;color:inherit}
+.choices a+a {padding-right:0;padding-left:12%;border-left:1px solid var(--line)}
+.choices a:hover h2 {text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.18em}
+.choices h2 {display:flex;justify-content:space-between;align-items:center;gap:.8rem}
+.choices span {font-family:system-ui,sans-serif;font-weight:400;color:var(--accent)}
+.choices svg {stroke:var(--accent);stroke-width:1.7;fill:none;stroke-linejoin:round;stroke-linecap:round;width:34px;height:34px;display:block;margin-bottom:1rem}
+.choices p {margin-top:.7rem;max-width:27rem}
+.contact-line {border-top:1px solid var(--line);padding-block:1.9rem 2.6rem}
+.contact-line a {display:inline-block;margin-left:.2rem}
+.heading {padding-block:clamp(2.7rem,6vw,4.7rem)}
+.heading h1 {font-size:clamp(2.45rem,5.2vw,4.1rem)}
+.contact {display:inline-flex;gap:1rem;margin-top:1.3rem;color:var(--brass);font-weight:700}
+.contact:hover,.topics a:hover {text-decoration:underline}
+.columns {display:grid;grid-template-columns:1fr 3fr;gap:6%;align-items:start;padding-block:clamp(2.4rem,6vw,5rem)}
+.topics {position:sticky;top:2rem;display:flex;flex-direction:column}
+.topics h2 {margin:0 0 .9rem;font-size:.83rem;color:var(--accent);text-transform:uppercase;letter-spacing:.1em}
+.topics a {padding:.6rem 0;line-height:1.5;font-size:1rem;text-decoration:none;color:var(--ink)}
+article {max-width:44rem;min-width:0}
+section[id] {scroll-margin:2rem}
+section[id]+section {margin-top:3.1rem}
+article h2 {margin-bottom:1.2rem}
+article p,article ul,article ol {margin-top:.95rem}
+article ul,article ol {padding-left:1.4rem}
+article li+li {margin-top:.7rem}
+strong {color:var(--ink)}
+details {border-bottom:1px solid var(--line)}
+details[open] {padding-bottom:1.25rem}
+summary {cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.1rem;list-style:none;font-weight:700;line-height:1.43;color:var(--ink)}
+summary::-webkit-details-marker {display:none}
+summary::after {content:"";width:10px;height:10px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:translateY(-3px) rotate(45deg);margin-right:.3rem;flex:none}
+details[open] summary::after {transform:translateY(3px) rotate(225deg)}
+summary:hover {color:var(--accent)}
+summary+p,summary+ol {margin-top:0}
+footer .bar {font-size:.94rem;padding-block:1.65rem;color:var(--sage)}
+@media(max-width:760px) {
+  .columns {display:block}
+  .topics {position:static;flex-direction:row;flex-wrap:wrap;gap:0 1.3rem;margin-bottom:2rem;padding-bottom:1.25rem;border-bottom:1px solid var(--line)}
+  .topics h2 {width:100%;margin-bottom:.32rem}
+  .topics a {text-decoration:underline;text-decoration-color:var(--line)}
+  .choices a {padding-right:8%}
+  .choices a+a {padding-left:8%}
+  .intro {grid-template-columns:1.6fr 1fr;gap:2%}
+}
+@media(max-width:570px) {
+  body {font-size:1.025rem}
+  .wrap {width:88%}
+  header .bar {padding-block:.65rem;gap:.25rem}
+  .brand {font-size:1.32rem;gap:.3rem}
+  .brand img {width:36px;height:36px}
+  .bar nav {gap:.95rem;font-size:.92rem}
+  .intro {display:flex;flex-direction:column;text-align:center;padding-block:2.75rem 1.4rem}
+  .eyebrow {font-size:.72rem;letter-spacing:.1em}
+  .arch {width:52%;margin-top:1rem}
+  .choices {grid-template-columns:1fr;gap:1.6rem;padding-block:1.75rem}
+  .choices a {padding:0}
+  .choices a+a {padding:1.6rem 0 0;border-left:none;border-top:1px solid var(--line)}
+  .choices svg {float:left;width:27px;height:27px;margin:2px .75rem 0 0}
+  .choices p {clear:both}
+  footer .bar {gap:.5rem}
+  footer .bar nav {column-gap:1.2rem}
+  section[id]+section {margin-top:2.35rem}
+}
+@media(max-height:500px) { .topics {position:static} }
+@media print {
+  header,footer,.topics,.arch,.skip {display:none}
+  body,.hero,.lead,.eyebrow,.contact,a {background:white;color:black}
+  .columns {display:block}
+  .heading,.columns {padding-block:1rem}
+  article {max-width:none}
+  h2 {break-after:avoid}
+}
