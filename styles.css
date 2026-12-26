@@ -103,6 +103,9 @@ footer .bar {font-size:.94rem;padding-block:1.65rem;color:var(--sage)}
 .segments label {flex:1;cursor:pointer;position:relative}
 .segments input {position:absolute;width:100%;height:100%;margin:0;inset:0;opacity:0;cursor:pointer}
 .segments span {display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:.625rem;font-size:1.1rem}
+.years {flex-wrap:wrap}
+.years label {flex:1 0 2.8rem}
+.years span {font-size:1rem;white-space:nowrap}
 .segments input:checked+span {background:var(--forest);color:var(--cream);font-weight:700}
 .segments input:focus-visible+span {outline:3px solid #946418;outline-offset:1px}
 .download {text-decoration:none;display:flex;align-items:center;justify-content:center;gap:.65rem;min-height:54px;padding:.65rem .75rem;background:var(--brass);color:#162f27;border-radius:.8rem;font-weight:700;text-align:center;line-height:1.35}
@@ -113,9 +116,11 @@ footer .bar {font-size:.94rem;padding-block:1.65rem;color:var(--sage)}
 @supports selector(:has(:checked)) {
   .builder fieldset,.download span:not(.fallback) {display:block}
   .download .fallback,.download {display:none}
-  .builder:has(#year-2026:checked) .year-2026,
   .builder:has(#year-2027:checked) .year-2027,
-  .builder:has(#year-2028:checked) .year-2028 {display:flex;margin-top:0}
+  .builder:has(#year-2028:checked) .year-2028,
+  .builder:has(#year-2029:checked) .year-2029,
+  .builder:has(#year-2030:checked) .year-2030,
+  .builder:has(#year-2031:checked) .year-2031 {display:flex;margin-top:0}
   .builder:has(#count-1:checked) .download:not(.count-1),
   .builder:has(#count-2:checked) .download:not(.count-2),
   .builder:has(#count-3:checked) .download:not(.count-3) {display:none}
