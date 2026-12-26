@@ -24,7 +24,8 @@ header,.hero,footer {background:var(--forest);color:var(--cream)}
 header .bar {padding-block:1.1rem;border-bottom:1px solid #d8b46b4a}
 .brand,.bar nav a,.contact {color:inherit;text-decoration:none;min-height:44px}
 .brand {font-size:1.62rem;letter-spacing:-.04em;font-weight:700;gap:.52rem}
-.brand img {border-radius:24%}
+.brand span {display:inline-flex;align-items:baseline;gap:.38em;line-height:1.15;white-space:nowrap}
+.brand img {display:block;height:.82em;width:auto;flex:none}
 .bar nav {gap:clamp(1rem,3vw,2.3rem);flex-wrap:wrap}
 .bar nav a[aria-current],.bar nav a:hover {color:var(--brass);text-decoration:underline;text-underline-offset:.48em}
 h1,h2,p {margin:0}
@@ -35,7 +36,7 @@ h2 {font-size:clamp(1.45rem,3vw,1.95rem);line-height:1.2;color:var(--ink);letter
 .date {margin-top:1.6rem;font-size:.97rem}
 .intro {display:grid;grid-template-columns:1.37fr 1fr;align-items:center;gap:5%;padding-block:clamp(3rem,6vw,5rem)}
 .intro .lead {max-width:30rem}
-.arch {display:block;color:var(--brass);width:100%;max-width:26rem;justify-self:end}
+.emblem {display:block;width:64%;max-width:17.5rem;height:auto;justify-self:center}
 .choices {display:grid;grid-template-columns:repeat(2,1fr);padding-block:clamp(2.4rem,5vw,4rem)}
 .choices a {padding-right:12%;text-decoration:none;color:inherit}
 .choices a+a {padding-right:0;padding-left:12%;border-left:1px solid var(--line)}
@@ -85,11 +86,10 @@ footer .bar {font-size:.94rem;padding-block:1.65rem;color:var(--sage)}
   .wrap {width:88%}
   header .bar {padding-block:.65rem;gap:.25rem}
   .brand {font-size:1.32rem;gap:.3rem}
-  .brand img {width:36px;height:36px}
   .bar nav {gap:.95rem;font-size:.92rem}
   .intro {display:flex;flex-direction:column;text-align:center;padding-block:2.75rem 1.4rem}
   .eyebrow {font-size:.72rem;letter-spacing:.1em}
-  .arch {width:52%;margin-top:1rem}
+  .emblem {width:38%;max-width:9rem;margin-block:1.9rem .9rem}
   .choices {grid-template-columns:1fr;gap:1.6rem;padding-block:1.75rem}
   .choices a {padding:0}
   .choices a+a {padding:1.6rem 0 0;border-left:none;border-top:1px solid var(--line)}
@@ -101,7 +101,7 @@ footer .bar {font-size:.94rem;padding-block:1.65rem;color:var(--sage)}
 }
 @media(max-height:500px) { .topics {position:static} }
 @media print {
-  header,footer,.topics,.arch,.skip {display:none}
+  header,footer,.topics,.emblem,.skip {display:none}
   body,.hero,.lead,.eyebrow,.contact,a {background:white;color:black}
   .columns {display:block}
   .heading,.columns {padding-block:1rem}
