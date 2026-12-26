@@ -37,11 +37,12 @@ h2 {font-size:clamp(1.45rem,3vw,1.95rem);line-height:1.2;color:var(--ink);letter
 .intro {display:grid;grid-template-columns:1.37fr 1fr;align-items:center;gap:5%;padding-block:clamp(3rem,6vw,5rem)}
 .intro .lead {max-width:30rem}
 .emblem {display:block;width:64%;max-width:17.5rem;height:auto;justify-self:center}
-.choices {display:grid;grid-template-columns:repeat(2,1fr);padding-block:clamp(2.4rem,5vw,4rem)}
-.choices a {padding-right:12%;text-decoration:none;color:inherit}
-.choices a+a {padding-right:0;padding-left:12%;border-left:1px solid var(--line)}
+.choices {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-block:clamp(2.4rem,4vw,3.4rem)}
+.choices a {padding-right:clamp(1rem,3vw,2.4rem);text-decoration:none;color:inherit}
+.choices a+a {padding-left:clamp(1rem,3vw,2.4rem);border-left:1px solid var(--line)}
+.choices a:last-child {padding-right:0}
 .choices a:hover h2 {text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.18em}
-.choices h2 {display:flex;justify-content:space-between;align-items:center;gap:.8rem}
+.choices h2 {font-size:clamp(1.38rem,2.25vw,1.8rem);display:flex;justify-content:space-between;align-items:center;gap:.8rem}
 .choices span {font-family:system-ui,sans-serif;font-weight:400;color:var(--accent)}
 .choices svg {stroke:var(--accent);stroke-width:1.7;fill:none;stroke-linejoin:round;stroke-linecap:round;width:34px;height:34px;display:block;margin-bottom:1rem}
 .choices p {margin-top:.7rem;max-width:27rem}
@@ -77,31 +78,74 @@ footer .bar {font-size:.94rem;padding-block:1.65rem;color:var(--sage)}
   .topics {position:static;flex-direction:row;flex-wrap:wrap;gap:0 1.3rem;margin-bottom:2rem;padding-bottom:1.25rem;border-bottom:1px solid var(--line)}
   .topics h2 {width:100%;margin-bottom:.32rem}
   .topics a {text-decoration:underline;text-decoration-color:var(--line)}
-  .choices a {padding-right:8%}
-  .choices a+a {padding-left:8%}
   .intro {grid-template-columns:1.6fr 1fr;gap:2%}
 }
 @media(max-width:570px) {
   body {font-size:1.025rem}
   .wrap {width:88%}
   header .bar {padding-block:.65rem;gap:.25rem}
-  .brand {font-size:1.32rem;gap:.3rem}
-  .bar nav {gap:.95rem;font-size:.92rem}
+  .brand {font-size:1.25rem}
+  .bar nav {gap:.75rem;font-size:.875rem}
+  header .wrap {width:92%}
   .intro {display:flex;flex-direction:column;text-align:center;padding-block:2.75rem 1.4rem}
   .eyebrow {font-size:.72rem;letter-spacing:.1em}
   .emblem {width:38%;max-width:9rem;margin-block:1.9rem .9rem}
-  .choices {grid-template-columns:1fr;gap:1.6rem;padding-block:1.75rem}
-  .choices a {padding:0}
-  .choices a+a {padding:1.6rem 0 0;border-left:none;border-top:1px solid var(--line)}
-  .choices svg {float:left;width:27px;height:27px;margin:2px .75rem 0 0}
-  .choices p {clear:both}
   footer .bar {gap:.5rem}
   footer .bar nav {column-gap:1.2rem}
   section[id]+section {margin-top:2.35rem}
 }
+.schedule {display:grid;grid-template-columns:1.18fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.schedule .lead {max-width:27rem}
+.builder {background:var(--cream);color:var(--ink);border-radius:1.4rem;padding:clamp(1.15rem,2.5vw,2rem);min-width:0}
+.builder fieldset {display:none;min-width:0;padding:0;border:0;margin:0 0 1.35rem}
+.builder legend {font-weight:700;line-height:1.4;padding:0;margin-bottom:.65rem}
+.segments {display:flex;border-radius:.8rem;background:#e6e3d1;padding:4px}
+.segments label {flex:1;cursor:pointer;position:relative}
+.segments input {position:absolute;width:100%;height:100%;margin:0;inset:0;opacity:0;cursor:pointer}
+.segments span {display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:.625rem;font-size:1.1rem}
+.segments input:checked+span {background:var(--forest);color:var(--cream);font-weight:700}
+.segments input:focus-visible+span {outline:3px solid #946418;outline-offset:1px}
+.download {text-decoration:none;display:flex;align-items:center;justify-content:center;gap:.65rem;min-height:54px;padding:.65rem .75rem;background:var(--brass);color:#162f27;border-radius:.8rem;font-weight:700;text-align:center;line-height:1.35}
+.download+.download {margin-top:.6rem}
+.download:hover {background:#e5c381}
+.download svg {width:1.3rem;height:1.3rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.download span:not(.fallback) {display:none}
+@supports selector(:has(:checked)) {
+  .builder fieldset,.download span:not(.fallback) {display:block}
+  .download .fallback,.download {display:none}
+  .builder:has(#year-2026:checked) .year-2026,
+  .builder:has(#year-2027:checked) .year-2027,
+  .builder:has(#year-2028:checked) .year-2028 {display:flex;margin-top:0}
+  .builder:has(#count-1:checked) .download:not(.count-1),
+  .builder:has(#count-2:checked) .download:not(.count-2),
+  .builder:has(#count-3:checked) .download:not(.count-3) {display:none}
+}
+@media(max-width:850px) {
+  .choices {grid-template-columns:1fr;gap:1.6rem;padding-block:1.75rem}
+  .choices a {padding:0}
+  .choices a+a {padding:1.6rem 0 0;border-left:none;border-top:1px solid var(--line)}
+  .choices svg {float:left;width:27px;height:27px;margin:2px .75rem 0 0}
+  .choices p {clear:both;max-width:none}
+  .schedule {gap:2rem;grid-template-columns:1fr 1.1fr}
+}
+@media(max-width:680px) {
+  .schedule {display:block;padding-block:2rem;max-width:30rem}
+  .schedule .eyebrow {margin-bottom:.6rem}
+  .schedule .lead {margin-top:1rem}
+  .builder {margin-top:1.5rem}
+}
+@media(max-width:355px) {
+  header .bar {flex-direction:column;align-items:stretch;gap:0;padding-block:.25rem}
+  .brand {justify-content:center}
+  header nav {justify-content:space-between}
+}
+@media(forced-colors:active) {
+  .segments input:checked+span {outline:2px solid Highlight}
+  .download {border:1px solid currentColor}
+}
 @media(max-height:500px) { .topics {position:static} }
 @media print {
-  header,footer,.topics,.emblem,.skip {display:none}
+  header,footer,.topics,.emblem,.skip,.builder {display:none}
   body,.hero,.lead,.eyebrow,.contact,a {background:white;color:black}
   .columns {display:block}
   .heading,.columns {padding-block:1rem}
