@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Download a free Excel prayer timetable for 2026, 2027 or 2028. Choose one, two or three Jumu’ah prayers, enter your local times and share the file with your congregation.">
+  <meta name="description" content="Download a free Excel prayer timetable for 2026, 2027 or 2028. Choose one to three Jumu’ah prayers and list up to four times and venues for each Eid.">
   <meta name="theme-color" content="#1e3c32">
   <meta name="referrer" content="no-referrer">
   <title>For mosques · Mihrāb</title>
@@ -94,6 +94,7 @@
       <nav class="topics" aria-label="Timetable guide">
         <h2>Timetable guide</h2>
         <a href="#prepare">Fill in the template</a>
+        <a href="#eid">Eid prayers</a>
         <a href="#publish">Share the file</a>
         <a href="#import">Import in Mihrāb</a>
         <a href="#questions">Common questions</a>
@@ -108,6 +109,12 @@
           </ol>
           <p>Mihrāb calculates sunrise when the mosque’s coordinates and time zone are available. You don’t need to enter it.</p>
         </section>
+        <section id="eid">
+          <h2>Eid prayers</h2>
+          <p>The optional <strong>Eid</strong> sheet has space for up to four prayers each for <strong>Eid al-Fitr</strong> and <strong>Eid al-Adha</strong>. Enter the date once your mosque confirms it.</p>
+          <p>Use one row per prayer, even when two start at the same time. Give each prayer its own local time, venue and street address or meeting point. Leave unused rows blank.</p>
+          <p>For a prayer in a park, include the park’s name and the nearest entrance. Use <strong>Notes</strong> for details such as parking, a family entrance or a rain plan.</p>
+        </section>
         <section id="publish">
           <h2>Share the file</h2>
           <p>Check your times, keep the column headings and save the workbook as <strong>.xlsx</strong>. If you use formulas, paste the results as values first.</p>
@@ -121,6 +128,7 @@
             <li>Choose <strong>Add Timetable Source</strong>, select <strong>PDF or spreadsheet</strong> and open your file.</li>
             <li>Select <strong>Daily times</strong>. Check the mosque, time zone, dates and prayer times, then tap <strong>Save reviewed timetable</strong>.</li>
           </ol>
+          <p>If the workbook includes Eid prayers, review each Eid separately. Confirm the date and venues before applying the schedule. You can also open just the Eid sheet from your mosque’s <strong>Announcements &amp; Eid</strong> settings in versions that support Eid workbooks.</p>
         </section>
         <section id="questions">
           <h2>Common questions</h2>
@@ -130,8 +138,11 @@
           <details><summary>Can we publish just one month or Ramadan?</summary>
             <p>Yes. In a copy of the workbook, delete the entire rows for dates outside your published period from <strong>Daily times</strong>. Include all five prayer starts on every remaining date.</p>
           </details>
-          <details><summary>Where do we list Eid prayers or extra congregations?</summary>
-            <p>Use the optional <strong>Services</strong> sheet for people reading the workbook. Mihrāb currently imports only <strong>Daily times</strong>.</p>
+          <details><summary>Can we add Eid locations later?</summary>
+            <p>Yes. You can share your daily timetable now. When you confirm the Eid location, update the <strong>Eid</strong> sheet, share the file again and tell your congregation which prayer changed.</p>
+          </details>
+          <details><summary>Where do we list other congregations?</summary>
+            <p>Use the optional <strong>Services</strong> sheet for extra congregations, such as a second Isha. This sheet is for readers only.</p>
           </details>
           <details><summary>What if a time changes?</summary>
             <p>Replace the file on your website and tell your congregation which dates changed. Anyone who saved the previous file needs to import the new copy.</p>
