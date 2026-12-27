@@ -8,15 +8,15 @@
   <meta name="referrer" content="no-referrer">
   <title>Mihrāb Support</title>
   <link rel="canonical" href="https://h4nk24rfvt-debug.github.io/mihrab-support/support/">
-  <link rel="icon" type="image/png" href="../assets/mihrab.png">
-  <link rel="apple-touch-icon" href="../assets/mihrab.png">
-  <link rel="stylesheet" href="../styles.css?v=3">
+  <link rel="icon" type="image/png" href="../assets/mihrab.png?v=6">
+  <link rel="apple-touch-icon" href="../assets/mihrab.png?v=6">
+  <link rel="stylesheet" href="../styles.css?v=6">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="../" aria-label="Mihrāb home"><span><img src="../assets/mosque-emblem.png" width="694" height="595" alt="">Mihrāb</span></a>
+      <a class="brand" href="../" aria-label="Mihrāb home"><span><img src="../assets/mosque-emblem.png?v=6" width="1024" height="1024" alt="">Mihrāb</span></a>
       <nav aria-label="Main">
         <a href="../for-mosques/">For mosques</a>
         <a href="../support/" aria-current="page">Support</a>
@@ -40,51 +40,92 @@
         <a href="#alerts">Reminders &amp; sounds</a>
         <a href="#direction">Qibla &amp; calendar</a>
         <a href="#devices">Widgets &amp; Watch</a>
+        <a href="#contributions">Optional contributions</a>
         <a href="#contact">Contact us</a>
       </nav>
       <article>
         <section id="times">
           <h2>Mosques &amp; prayer times</h2>
           <details><summary>How do I add or switch mosques?</summary>
-            <p>Choose <strong>Find a mosque</strong> on first launch. Later, open <strong>Settings → Mosques and timetables</strong> and tap the plus button. Check the city and address before choosing a result. To switch, select a saved mosque and tap <strong>Done</strong>.</p>
+            <p>Choose <strong>Find a mosque</strong> on first launch. Later, open <strong>Settings → My mosques → Find or add a mosque</strong>. Check the city and address before choosing a result. To switch, select a saved mosque and tap <strong>Use mosque</strong>. Tap <strong>Cancel</strong> to keep your current selection.</p>
+          </details>
+          <details><summary>Can I use Mihrāb without a mosque or location access?</summary>
+            <p>Choose <strong>Use my city</strong> on the welcome screen. Enter your city and country, check the local time and save. City search uses Apple Maps. You can leave access to your current location off.</p>
+            <p>You’ll see calculated prayer times. Check with your mosque for Iqamah, Jumu’ah and Eid services.</p>
           </details>
           <details><summary>Why do my times differ from the mosque’s?</summary>
             <p>Compare the date, time zone and selected mosque with its published timetable. The first time is the start of prayer. Iqamah is when the congregation begins.</p>
-            <p>Under <strong>Settings → Display → Prayer time source</strong>, choose the mosque timetable to follow its schedule. Calculated times depend on your location, calculation method, Asr setting and adjustments.</p>
+            <p>Under <strong>Settings → Prayer times</strong>, choose the mosque timetable to follow its schedule. Calculated times depend on your location, calculation method, Asr setting and adjustments.</p>
           </details>
-          <details><summary>What if I see saved times or a missing month?</summary>
-            <p>Check your connection and the date range of your source. Open your mosque’s settings and check its timetable link or import the latest schedule. Review the dates, times and Iqamah entries before confirming. If an update fails, compare saved times with the mosque’s latest publication.</p>
+          <details><summary>Why are there two Asr times?</summary>
+            <p>Some mosques publish two starts for Asr. If Mihrāb asks you to choose, compare <strong>Mithl 1 (earlier)</strong> and <strong>Mithl 2 (later)</strong> with the time you follow. If you’re unsure, check with your mosque before saving. Iqamah is the separate time when the congregation begins.</p>
+          </details>
+          <details><summary>Will an imported timetable update itself?</summary>
+            <p>When you import a file, photo or link, Mihrāb saves a copy. You can use it offline for the dates it covers. If your mosque corrects a time or publishes a new month, import the latest timetable again.</p>
+            <p>Before saving, check the mosque, date range, prayer times and Iqamah against the mosque’s latest timetable.</p>
+          </details>
+          <details><summary>How do I update saved times or find a missing month?</summary>
+            <p>In <strong>Settings → My mosques</strong>, tap <strong>Details</strong> beside your mosque. Check which timetable supplies today’s times and which dates it covers.</p>
+            <p>For a saved file, choose <strong>Update timetable</strong>. If you have several files, find the right one under <strong>Manage timetables</strong>.</p>
+            <p>If your mosque already has a connected source, check your internet connection and tap <strong>Check for updates</strong>. If an update fails, confirm the times with your mosque.</p>
           </details>
           <details><summary>Can our mosque share an Excel timetable?</summary>
-            <p>Yes. Download a free <a href="../for-mosques/">annual Excel template</a>, enter your mosque’s published times and share the completed file. In Mihrāb, select the <strong>Daily times</strong> worksheet and check the dates and time zone before saving.</p>
+            <p>Yes. Download a free <a href="../for-mosques/">annual Excel template</a>, enter your mosque’s published times and share the completed file. Mihrāb reads the <strong>Daily times</strong> sheet in its own templates. Check the dates and time zone before saving.</p>
           </details>
           <details><summary>Where are Jumu’ah and Eid times?</summary>
             <p>Check the Friday schedule in your timetable. For Eid, open your mosque’s <strong>Announcements &amp; Eid</strong> settings. If your mosque shares a <a href="../for-mosques/#eid">Mihrāb Excel file</a>, check its Eid sheet for the date, times and venues. Some prayers may be held away from the mosque.</p>
           </details>
           <details><summary>How do I get back to my home mosque?</summary>
-            <p>Open <strong>Settings → Travel &amp; Driver</strong>. Choose <strong>End Travel Mode</strong> or <strong>End driving shift</strong> for the active mode. Your saved home mosque stays in place. Make changes while safely parked.</p>
+            <p>Open <strong>Settings → Travel &amp; Driver</strong>. Choose <strong>End Travel</strong> or <strong>End shift</strong> for the active mode. Closing the screen keeps the trip active. For a timed return, check <strong>Settings → Notifications</strong> for the first Home alert. If none appears, reopen Mihrāb when you return and check your schedule. Make changes while safely parked.</p>
+          </details>
+          <details><summary>Will Driver remind me when to leave?</summary>
+            <p>While parked, save a departure time for your stop. Under <strong>Driver reminders</strong>, turn on <strong>Alerts for saved departures</strong>. This applies to all saved departures for the shift.</p>
+            <p>Check the prayer plan after you start the shift to see whether the alert was scheduled. Quiet hours, daily limits and your iPhone’s notification settings can affect alerts.</p>
           </details>
         </section>
         <section id="alerts">
           <h2>Reminders &amp; sounds</h2>
+          <details id="silence"><summary>Can I silence just one prayer?</summary>
+            <p>For example, if you have a meeting during Asr tomorrow, you can keep the notification without the sound.</p>
+            <ol>
+              <li>Open <strong>Prayer → Today</strong>. Swipe sideways or use the arrows to choose today, tomorrow or the day after. Check the date and place.</li>
+              <li>Tap the bell beside the prayer time. A crossed-out bell confirms the change. Your usual settings stay the same.</li>
+              <li>To bring the sound back, tap <strong>Undo</strong> right away or tap the crossed-out bell while a reminder is still due.</li>
+            </ol>
+            <p>This silences any remaining alerts for that prayer on that date at that place, including linked early, Iqamah and departure reminders. If two prayers share a single alert, it stays silent while either one is silenced. Quiet hours still apply.</p>
+          </details>
+          <details><summary>Why is there no bell beside a prayer?</summary>
+            <p>The bell appears when a reminder with sound is still due or you’ve silenced it for this date. Check <strong>Settings → Notifications</strong> to set up regular reminders. Sunrise and Eid do not have a bell.</p>
+          </details>
           <details><summary>Why haven’t I received a prayer alert?</summary>
             <ol>
-              <li>In <strong>Settings → Notifications</strong> in Mihrāb, enable prayer notifications, choose the prayers and tap <strong>Save</strong>. Allow notifications if prompted.</li>
-              <li>Tap <strong>Refresh status</strong>. If access is off, open <strong>iPhone Settings → Notifications → Mihrāb</strong> and allow alerts.</li>
-              <li>Check the selected mosque has upcoming published times. Mosque reminders pause when calculated location times are selected.</li>
-              <li>Review Focus, Silent Mode, quiet hours and daily limits. Try <strong>Sounds → Send test notification</strong>.</li>
+              <li>Open <strong>Settings → Notifications</strong>. Check the place name. Turn on <strong>City reminders</strong> for calculated times or <strong>Mosque reminders</strong> for published times. The main switch takes effect right away. Tap <strong>Save</strong> for individual changes.</li>
+              <li>Allow notifications when prompted. If access is off, tap <strong>Open iPhone Settings</strong> and allow notifications.</li>
+              <li>Tap a prayer to change the sound or add an early reminder. Tap <strong>Save</strong> after editing. Check the next alert and whether it will be silent during quiet hours.</li>
+              <li>If you see no alert, check the dates in your timetable and your daily limit. If the alert was silent, check quiet hours, Focus and Silent Mode. Try <strong>Sounds and test → Send test notification</strong>. A test can play even during quiet hours.</li>
             </ol>
             <p>If it still fails, email us the status or the exact error message. Leave out personal details.</p>
           </details>
+          <details><summary>Can I undo an edit in Notifications before saving?</summary>
+            <p>Before saving, tap <strong>Undo</strong> under that prayer. For example, <strong>Undo Fajr changes</strong> restores your saved Fajr sound and early reminder. Your other edits stay in place. Tap <strong>Save</strong> to apply them.</p>
+            <p>The main reminders switch takes effect immediately. To undo that switch, tap it again.</p>
+          </details>
+          <details><summary>Why is my next alert silent?</summary>
+            <p>If you see <strong>Silent this time only</strong>, open <strong>Prayer → Today</strong>, choose the date and tap the crossed-out bell beside the prayer. For regular alerts, check the prayer’s sound and <strong>Quiet hours and limits</strong> in <strong>Settings → Notifications</strong>.</p>
+          </details>
+          <details><summary>What happens to the early reminder if I turn off a prayer alert?</summary>
+            <p>If you turn off a prayer that has an early reminder, choose <strong>Turn off both</strong> or <strong>Keep the early reminder only</strong>. Tap <strong>Save</strong> to apply your choice.</p>
+          </details>
           <details><summary>How do I choose the Adhan or import a sound?</summary>
-            <p>Open <strong>Notifications → Prayer alerts</strong>, choose a prayer, select its sound and save. To add your own clip, open <strong>Notifications → Sounds → Add a sound from Files</strong>. Choose a WAV, AIFF or CAF file up to 29 seconds long that you have permission to use.</p>
-            <p>The sound you test is a preview. Select it for each prayer where you want it to play.</p>
+            <p>Open <strong>Settings → Notifications</strong>. If alerts are off, first tap <strong>Review saved choices</strong>. Tap a prayer’s name, choose its sound and tap <strong>Save</strong>. Saving your choices leaves the main switch unchanged. To add your own clip, open <strong>Notifications → Sounds and test → Add recording from Files</strong>. Choose a WAV, AIFF or CAF file under 30 seconds and up to 32 MB that you have permission to use.</p>
+            <p>To set a default, open <strong>Sounds and test</strong>, tap a sound’s name, then tap <strong>Save</strong>. The play button lets you listen without changing anything. Prayers with their own sound keep it.</p>
+            <p>Your iPhone may stop a long sound before it finishes. Try a short tone if this happens. Testing a sound leaves your prayer settings unchanged. If a recording is in use, choose a different sound for those reminders and save before removing the recording.</p>
           </details>
         </section>
         <section id="direction">
           <h2>Qibla &amp; Hijri calendar</h2>
           <details><summary>How do I improve the compass reading?</summary>
-            <p>Check Mihrāb’s location access. Hold the phone flat, away from magnetic cases and large metal objects. On the Qibla screen, tap <strong>Improve compass accuracy</strong> or use <strong>Map</strong> to compare the direction with a nearby landmark.</p>
+            <p>To use your current position, allow location access on the Qibla screen. Hold the phone flat, away from magnetic cases and large metal objects. On the Qibla screen, tap <strong>Improve compass accuracy</strong> or use <strong>Map</strong> to compare the direction with a nearby landmark.</p>
           </details>
           <details><summary>Why is the Hijri date different?</summary>
             <p>Open <strong>Settings → Hijri calendar</strong> and check the method, saved location and day adjustment. Local sighting decisions can differ from astronomical predictions. Check the mosque’s announcement for local observances.</p>
@@ -92,11 +133,39 @@
         </section>
         <section id="devices">
           <h2>Widgets &amp; Apple Watch</h2>
+          <details><summary>Why does the same prayer appear twice?</summary>
+            <p>The <strong>Now &amp; Next Five</strong> widget lists prayers in order, even across midnight. If Isha appears at both ends, the second Isha is a day later. Choose the <strong>Today</strong> widget to see just one day.</p>
+          </details>
+          <details><summary>How do I get back to today in the calendar widget?</summary>
+            <p>Tap the month name between the arrows. If you leave a different month open, the calendar returns to the current month at the next midnight in your selected location. Browsing months leaves your prayer times and reminders unchanged.</p>
+          </details>
           <details><summary>How do I refresh a widget?</summary>
             <p>Open Mihrāb on your iPhone and check the current timetable. Allow time for iOS to refresh the widget. If it still shows old times, remove the widget and add it again.</p>
           </details>
           <details><summary>Why is my watch showing old times?</summary>
             <p>Open Mihrāb on your paired iPhone and load the latest timetable. Open Mihrāb on Apple Watch and tap <strong>Sync with iPhone</strong>. Complications use the last schedule saved on the watch.</p>
+          </details>
+        </section>
+        <section id="contributions">
+          <h2>Optional contributions</h2>
+          <details><summary>Do I need to pay to use Mihrāb?</summary>
+            <p>No. Every feature is free. If you’d like to help with development, open <strong>Settings → Support ongoing development</strong>. You can always find this page there, even if you’ve turned off invitations.</p>
+            <p>To contribute, choose an amount and tap the <strong>Give</strong> button showing that price. Check the amount before confirming with Apple. Each contribution is a single payment. There’s no subscription.</p>
+          </details>
+          <details><summary>How do I stop invitations?</summary>
+            <p>Tap <strong>Don’t ask again</strong> on an invitation, or open <strong>Settings → Support ongoing development</strong> and turn off <strong>Show support invitations</strong>. Your prayer alerts stay the same.</p>
+            <p>You may see an invitation after setup and another after 14 days of use. After that, regular invitations are at least 90 days apart. A Ramadan invitation may appear once during the month, at least two weeks after any other invitation. It resets the 90-day wait.</p>
+          </details>
+          <details><summary>Does a monthly reminder mean I’ll pay every month?</summary>
+            <p>No. Once Apple confirms your contribution, Mihrāb stops asking on this iPhone. If you choose a monthly reminder, it appears only inside the app. It never sends a push notification or charges you automatically.</p>
+            <p>To stop these reminders, open <strong>Settings → Support ongoing development</strong> and turn off <strong>Remind me monthly</strong>.</p>
+          </details>
+          <details><summary>Why can’t I see prices?</summary>
+            <p>Purchases may be restricted on your iPhone or the App Store may be unavailable. If you see <strong>Try again</strong>, tap it to check for prices. You can keep using every feature for free.</p>
+          </details>
+          <details><summary>What if my contribution is waiting for approval?</summary>
+            <p>You can close the screen. Wait for Apple’s response before trying again. If you’re unsure whether a payment went through, check your App Store purchase history. Please leave payment details out of support emails.</p>
+            <p>If the request was declined or canceled, tap <strong>Request declined or canceled?</strong> and then <strong>Clear notice</strong>. This clears the message on your iPhone. It cannot cancel a payment with Apple.</p>
           </details>
         </section>
         <section id="contact">

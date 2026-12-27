@@ -2,12 +2,12 @@
 @font-face{font-family:Ubuntu;src:url("assets/Ubuntu-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
 :root {
   --forest:#1e3c32;
-  --cream:#f6efde;
-  --brass:#d8b46b;
-  --sage:#c9d6be;
-  --ink:#193d32;
+  --cream:#f2e8d1;
+  --brass:#e8c480;
+  --sage:#7a9466;
+  --ink:#1e3c32;
   --body:#344f44;
-  --accent:#795516;
+  --accent:var(--forest);
   --line:rgba(30,60,50,.2);
 }
 * {box-sizing:border-box}
@@ -21,18 +21,18 @@ a:hover {text-decoration-thickness:.14em}
 header,.hero,footer {background:var(--forest);color:var(--cream)}
 .bar,.brand,.bar nav,.bar nav a,.contact {display:flex;align-items:center}
 .bar {justify-content:space-between;gap:1rem;flex-wrap:wrap}
-header .bar {padding-block:1.1rem;border-bottom:1px solid #d8b46b4a}
+header .bar {padding-block:1.1rem;border-bottom:1px solid #e8c4804a}
 .brand,.bar nav a,.contact {color:inherit;text-decoration:none;min-height:44px}
 .brand {font-size:1.62rem;letter-spacing:-.04em;font-weight:700;gap:.52rem}
 .brand span {display:inline-flex;align-items:baseline;gap:.38em;line-height:1.15;white-space:nowrap}
-.brand img {display:block;height:.82em;width:auto;flex:none}
+.brand img {display:block;height:1.2em;width:auto;flex:none;transform:translateY(.12em)}
 .bar nav {gap:clamp(1rem,3vw,2.3rem);flex-wrap:wrap}
 .bar nav a[aria-current],.bar nav a:hover {color:var(--brass);text-decoration:underline;text-underline-offset:.48em}
 h1,h2,p {margin:0}
 h1 {font-size:clamp(2.6rem,6.1vw,4.85rem);line-height:1.06;letter-spacing:-.045em}
 h2 {font-size:clamp(1.45rem,3vw,1.95rem);line-height:1.2;color:var(--ink);letter-spacing:-.025em}
 .eyebrow {color:var(--brass);font-size:.83rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin-bottom:1.25rem}
-.lead {font-size:clamp(1.12rem,2.3vw,1.38rem);line-height:1.5;margin-top:1.3rem;color:var(--sage);max-width:47rem}
+.lead {font-size:clamp(1.12rem,2.3vw,1.38rem);line-height:1.5;margin-top:1.3rem;color:var(--cream);max-width:47rem}
 .date {margin-top:1.6rem;font-size:.97rem}
 .intro {display:grid;grid-template-columns:1.37fr 1fr;align-items:center;gap:5%;padding-block:clamp(3rem,6vw,5rem)}
 .intro .lead {max-width:30rem}
@@ -72,7 +72,7 @@ summary::after {content:"";width:10px;height:10px;border-right:2px solid var(--a
 details[open] summary::after {transform:translateY(3px) rotate(225deg)}
 summary:hover {color:var(--accent)}
 summary+p,summary+ol {margin-top:0}
-footer .bar {font-size:.94rem;padding-block:1.65rem;color:var(--sage)}
+footer .bar {font-size:.94rem;padding-block:1.65rem;color:var(--cream)}
 @media(max-width:760px) {
   .columns {display:block}
   .topics {position:static;flex-direction:row;flex-wrap:wrap;gap:0 1.3rem;margin-bottom:2rem;padding-bottom:1.25rem;border-bottom:1px solid var(--line)}
@@ -109,12 +109,17 @@ footer .bar {font-size:.94rem;padding-block:1.65rem;color:var(--sage)}
 .segments input:checked+span {background:var(--forest);color:var(--cream);font-weight:700}
 .segments input:focus-visible+span {outline:3px solid #946418;outline-offset:1px}
 .download {text-decoration:none;display:flex;align-items:center;justify-content:center;gap:.65rem;min-height:54px;padding:.65rem .75rem;background:var(--brass);color:#162f27;border-radius:.8rem;font-weight:700;text-align:center;line-height:1.35}
-.download:hover {background:#e5c381}
+.download:hover {background:var(--forest);color:var(--cream)}
+.download:focus-visible {outline-color:var(--forest)}
 .download svg {width:1.3rem;height:1.3rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 #workbooks {border:0;padding-bottom:0}
 #workbooks ul {list-style:none;margin:.8rem 0 0;padding:0;max-height:17rem;overflow-y:auto}
-#workbooks li {display:grid;grid-template-columns:repeat(4,1fr);align-items:center;text-align:center;border-top:1px solid var(--line)}
-#workbooks li a {padding:.5rem}
+#workbooks li {display:grid;grid-template-columns:max-content repeat(4,minmax(0,1fr));align-items:center;text-align:center;border-top:1px solid var(--line)}
+#workbooks li a {display:grid;place-items:center;min-height:44px;padding:.35rem .1rem}
+@media(max-width:25rem) {
+  #workbooks li {grid-template-columns:repeat(4,minmax(0,1fr))}
+  #workbooks li strong {grid-column:1/-1;margin-top:.35rem}
+}
 @media(max-width:850px) {
   .choices {grid-template-columns:1fr;gap:1.6rem;padding-block:1.75rem}
   .choices a {padding:0}
