@@ -14,7 +14,7 @@
     files.set(Number(row.dataset.year), row.querySelectorAll("a[download]"));
   }
 
-  const available = Array.from(files.keys()).filter(value => value <= 2049).sort((a, b) => a - b);
+  const available = Array.from(files.keys()).sort((a, b) => a - b);
   let firstYear;
   let timer;
 
