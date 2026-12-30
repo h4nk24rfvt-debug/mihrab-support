@@ -7,6 +7,8 @@
   const language = document.getElementById("workbook-language");
   const languages = new Map(Array.from(language.options, option => [option.value, option.textContent]));
   const caption = download.textContent.trim();
+  const sheetNames = document.querySelectorAll("[data-workbook-tab]");
+  let lastLanguage;
   const files = new Map();
   for (const row of library.querySelectorAll("[data-year]")) {
     files.set(Number(row.dataset.year), row.querySelectorAll("a[download]"));
@@ -28,6 +30,15 @@
     const href = link.getAttribute("href").replace(/(?:-(?:ar|ur|fr|id))?\.xlsx$/, ending);
     download.setAttribute("href", href);
     download.setAttribute("aria-label", [caption, link.getAttribute("aria-label"), languages.get(code)].join(" · "));
+    if (lastLanguage !== code) {
+      for (const label of sheetNames) {
+        const title = label.getAttribute("data-" + code);
+        label.lang = code;
+        label.textContent = title ? " (" + title + ")" : "";
+        label.hidden = !title;
+      }
+      lastLanguage = code;
+    }
   }
 
   function showYears(options) {

@@ -17,7 +17,7 @@
   <link rel="icon" type="image/png" href="../../assets/mihrab.png?v=6">
   <link rel="apple-touch-icon" href="../../assets/mihrab.png?v=6">
   <link rel="stylesheet" href="../../styles.css?v=7">
-  <script defer src="../../for-mosques/timetable.js?v=7"></script>
+  <script defer src="../../for-mosques/timetable.js?v=8"></script>
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
@@ -109,16 +109,16 @@
         <section id="prepare">
           <h2>Remplir le modèle</h2>
           <ol>
-            <li>Dans <strong>Mosquée</strong>, indiquez le nom de la mosquée, la ville et le pays. Ajoutez l’État ou la province s’il y a lieu.</li>
-            <li>Dans <strong>Horaires quotidiens</strong>, saisissez le début des cinq prières en heure locale sur 24 h, par exemple 05:30 ou 20:15. Ajoutez les heures d’iqama si vous les connaissez.</li>
+            <li>Dans <strong>Mosquée</strong><bdi data-workbook-tab data-en="Mosque" data-ar="المسجد" data-ur="مسجد" data-id="Masjid" hidden></bdi>, indiquez le nom de la mosquée, la ville et le pays. Ajoutez l’État ou la province s’il y a lieu.</li>
+            <li>Dans <strong>Horaires quotidiens</strong><bdi data-workbook-tab data-en="Daily times" data-ar="المواقيت اليومية" data-ur="روزانہ کے اوقات" data-id="Jadwal harian" hidden></bdi>, saisissez le début des cinq prières en heure locale sur 24 h, par exemple 05:30 ou 20:15. Ajoutez les heures d’iqama si vous les connaissez.</li>
             <li>Le vendredi, indiquez le début de chaque <strong>prière du vendredi</strong> et l’iqama si elle est publiée. Laissez les deux cases vides pour les séances non prévues.</li>
-            <li>Dans <strong>Autres prières</strong>, ajoutez le Tarawih ou le Tahajjud si vous les organisez. Utilisez une ligne par prière à la date locale de début. Un Tahajjud à 02:00 dans la nuit du vendredi au samedi s’inscrit le samedi.</li>
+            <li>Dans <strong>Autres prières</strong><bdi data-workbook-tab data-en="Services" data-ar="الصلوات الإضافية" data-ur="اضافی نمازیں" data-id="Salat tambahan" hidden></bdi>, ajoutez le Tarawih ou le Tahajjud si vous les organisez. Utilisez une ligne par prière à la date locale de début. Un Tahajjud à 02:00 dans la nuit du vendredi au samedi s’inscrit le samedi.</li>
           </ol>
           <p>Mihrāb calcule le lever du soleil à partir des coordonnées et du fuseau horaire de la mosquée. Vous n’avez pas à le saisir.</p>
         </section>
         <section id="eid">
           <h2>Prières de l’Aïd</h2>
-          <p>L’onglet facultatif <strong>Aïd</strong> accepte jusqu’à quatre prières pour l’<strong>Aïd al-Fitr</strong> et quatre pour l’<strong>Aïd al-Adha</strong>. Inscrivez la date dès que votre mosquée la confirme.</p>
+          <p>L’onglet facultatif <strong>Aïd</strong><bdi data-workbook-tab data-en="Eid" data-ar="العيد" data-ur="عید" data-id="Id" hidden></bdi> accepte jusqu’à quatre prières pour l’<strong>Aïd al-Fitr</strong> et quatre pour l’<strong>Aïd al-Adha</strong>. Inscrivez la date dès que votre mosquée la confirme.</p>
           <p>Utilisez une ligne par prière, même à heure identique. Précisez l’heure locale, le lieu et l’adresse ou le point de rendez-vous. Laissez les autres lignes vides.</p>
           <p>Pour une prière dans un parc, précisez son nom et l’entrée la plus proche. Utilisez <strong>Notes</strong> pour le stationnement, l’entrée des familles ou la solution en cas de pluie.</p>
         </section>
@@ -134,7 +134,7 @@
             <li>Ouvrez <strong>Réglages → Mes mosquées</strong>. Touchez <strong>Détails</strong> à côté de la mosquée.</li>
             <li>Touchez <strong>Ajouter un horaire</strong>. Pour remplacer un fichier, choisissez <strong>Mettre à jour l’horaire</strong>. Pour conserver les deux, choisissez <strong>Gérer les horaires → Ajouter un autre horaire</strong>.</li>
             <li>Choisissez <strong>PDF ou feuille de calcul</strong>, puis <strong>Choisir un PDF, XLSX ou CSV</strong> et ouvrez le fichier.</li>
-            <li>Mihrāb lit l’onglet <strong>Horaires quotidiens</strong>. Vérifiez la mosquée, le fuseau horaire, les dates et les heures, puis touchez <strong>Enregistrer l’horaire</strong>.</li>
+            <li>Mihrāb lit l’onglet <strong>Horaires quotidiens</strong><bdi data-workbook-tab data-en="Daily times" data-ar="المواقيت اليومية" data-ur="روزانہ کے اوقات" data-id="Jadwal harian" hidden></bdi>. Vérifiez la mosquée, le fuseau horaire, les dates et les heures, puis touchez <strong>Enregistrer l’horaire</strong>.</li>
           </ol>
           <p>Si une ancienne version de Mihrāb ne reconnaît pas les en-têtes traduits, utilisez le modèle en anglais.</p>
           <p>Vérifiez séparément les dates et les lieux de chaque Aïd avant de valider. Pour importer uniquement cet onglet, ouvrez <strong>Détails → Annonces et Aïd</strong> et choisissez <strong>Importer une affiche, un PDF ou un classeur de l’Aïd</strong>.</p>
@@ -145,13 +145,13 @@
             <p>Choisissez le maximum de l’année. Chaque séance possède deux colonnes, début et iqama. Laissez les deux vides les vendredis sans cette séance.</p>
           </details>
           <details><summary>Peut-on publier un seul mois ou le ramadan ?</summary>
-            <p>Oui. Dans une copie, supprimez les lignes entières hors période dans <strong>Horaires quotidiens</strong>. Renseignez le début des cinq prières pour chaque jour conservé.</p>
+            <p>Oui. Dans une copie, supprimez les lignes entières hors période dans <strong>Horaires quotidiens</strong><bdi data-workbook-tab data-en="Daily times" data-ar="المواقيت اليومية" data-ur="روزانہ کے اوقات" data-id="Jadwal harian" hidden></bdi>. Renseignez le début des cinq prières pour chaque jour conservé.</p>
           </details>
           <details><summary>Peut-on ajouter les lieux de l’Aïd plus tard ?</summary>
-            <p>Oui. Partagez les horaires quotidiens maintenant. Une fois le lieu confirmé, mettez à jour <strong>Aïd</strong>, renvoyez le fichier et indiquez la prière concernée.</p>
+            <p>Oui. Partagez les horaires quotidiens maintenant. Une fois le lieu confirmé, mettez à jour <strong>Aïd</strong><bdi data-workbook-tab data-en="Eid" data-ar="العيد" data-ur="عید" data-id="Id" hidden></bdi>, renvoyez le fichier et indiquez la prière concernée.</p>
           </details>
           <details><summary>Où inscrire les autres prières ?</summary>
-            <p>Dans <strong>Autres prières</strong>, choisissez Tahajjud, Tarawih ou Deuxième Isha, ou saisissez une autre prière. Précisez le lieu s’il diffère. La consultation ne modifie ni les cinq prières ni les rappels.</p>
+            <p>Dans <strong>Autres prières</strong><bdi data-workbook-tab data-en="Services" data-ar="الصلوات الإضافية" data-ur="اضافی نمازیں" data-id="Salat tambahan" hidden></bdi>, choisissez Tahajjud, Tarawih ou Deuxième Isha, ou saisissez une autre prière. Précisez le lieu s’il diffère. La consultation ne modifie ni les cinq prières ni les rappels.</p>
           </details>
           <details><summary>Que faire si un horaire change ?</summary>
             <p>Remplacez le fichier du site et indiquez les dates modifiées aux fidèles. Les personnes ayant enregistré l’ancien fichier doivent importer la nouvelle version.</p>
