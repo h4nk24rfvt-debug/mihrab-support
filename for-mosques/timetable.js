@@ -4,12 +4,15 @@
   const picker = document.getElementById("template-picker");
   const years = picker.querySelector(".years");
   const download = picker.querySelector(".download");
+  const language = document.getElementById("workbook-language");
+  const languages = new Map(Array.from(language.options, option => [option.value, option.textContent]));
+  const caption = download.textContent.trim();
   const files = new Map();
   for (const row of library.querySelectorAll("[data-year]")) {
     files.set(Number(row.dataset.year), row.querySelectorAll("a[download]"));
   }
 
-  const available = Array.from(files.keys()).sort((a, b) => a - b);
+  const available = Array.from(files.keys()).filter(value => value <= 2049).sort((a, b) => a - b);
   let firstYear;
   let timer;
 
@@ -18,8 +21,13 @@
     const count = picker.querySelector('input[name="count"]:checked');
     if (!year || !count) return;
     const link = files.get(Number(year.value))[Number(count.value) - 1];
-    download.setAttribute("href", link.getAttribute("href"));
-    download.setAttribute("aria-label", "Download Excel template for " + link.getAttribute("aria-label"));
+    // The original English URLs have no language suffix. Always derive the
+    // link from this page's static archive so repeated changes never stack.
+    const code = languages.has(language.value) ? language.value : "en";
+    const ending = code === "en" ? ".xlsx" : "-" + code + ".xlsx";
+    const href = link.getAttribute("href").replace(/(?:-(?:ar|ur|fr|id))?\.xlsx$/, ending);
+    download.setAttribute("href", href);
+    download.setAttribute("aria-label", [caption, link.getAttribute("aria-label"), languages.get(code)].join(" · "));
   }
 
   function showYears(options) {

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -8,10 +8,16 @@
   <meta name="referrer" content="no-referrer">
   <title>For mosques · Mihrāb</title>
   <link rel="canonical" href="https://h4nk24rfvt-debug.github.io/mihrab-support/for-mosques/">
+  <link rel="alternate" hreflang="en" href="https://h4nk24rfvt-debug.github.io/mihrab-support/for-mosques/">
+  <link rel="alternate" hreflang="ar" href="https://h4nk24rfvt-debug.github.io/mihrab-support/ar/for-mosques/">
+  <link rel="alternate" hreflang="ur" href="https://h4nk24rfvt-debug.github.io/mihrab-support/ur/for-mosques/">
+  <link rel="alternate" hreflang="fr" href="https://h4nk24rfvt-debug.github.io/mihrab-support/fr/for-mosques/">
+  <link rel="alternate" hreflang="id" href="https://h4nk24rfvt-debug.github.io/mihrab-support/id/for-mosques/">
+  <link rel="alternate" hreflang="x-default" href="https://h4nk24rfvt-debug.github.io/mihrab-support/for-mosques/">
   <link rel="icon" type="image/png" href="../assets/mihrab.png?v=6">
   <link rel="apple-touch-icon" href="../assets/mihrab.png?v=6">
-  <link rel="stylesheet" href="../styles.css?v=6">
-  <script defer src="./timetable.js"></script>
+  <link rel="stylesheet" href="../styles.css?v=7">
+  <script defer src="./timetable.js?v=7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -23,6 +29,8 @@
         <a href="../support/">Support</a>
         <a href="../privacy/">Privacy</a>
       </nav>
+      <details class="languages"><summary><span class="visually-hidden">Website language · </span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>English</span></summary>
+        <div class="language-links"><a href="./" lang="en" hreflang="en" dir="ltr" aria-current="page">English</a><a href="../ar/for-mosques/" lang="ar" hreflang="ar" dir="rtl">العربية</a><a href="../ur/for-mosques/" lang="ur" hreflang="ur" dir="rtl">اردو</a><a href="../fr/for-mosques/" lang="fr" hreflang="fr" dir="ltr">Français</a><a href="../id/for-mosques/" lang="id" hreflang="id" dir="ltr">Bahasa Indonesia</a></div></details>
     </div>
   </header>
   <main id="main">
@@ -48,6 +56,7 @@
                 <label><input type="radio" name="count" value="4"><span>4</span></label>
               </div>
             </fieldset>
+            <div class="workbook-language"><label for="workbook-language">Workbook language</label><select id="workbook-language" name="language" dir="auto"><option value="en" lang="en" dir="ltr" selected>English</option><option value="ar" lang="ar" dir="rtl">العربية</option><option value="ur" lang="ur" dir="rtl">اردو</option><option value="fr" lang="fr" dir="ltr">Français</option><option value="id" lang="id" dir="ltr">Bahasa Indonesia</option></select></div>
             <div aria-live="polite">
               <a class="download" download>
                 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></svg>
@@ -131,9 +140,10 @@
         <section id="prepare">
           <h2>Fill in the template</h2>
           <ol>
-            <li>On <strong>Mosque</strong>, enter your mosque’s name and city.</li>
+            <li>On <strong>Mosque</strong>, enter your mosque’s name, city and country. Include the state or province where applicable.</li>
             <li>On <strong>Daily times</strong>, enter the five daily prayer starts using local 24-hour time, such as 05:30 or 20:15. Add Iqamah times where available.</li>
             <li>On Fridays, add each <strong>Jumu’ah</strong> start and its Iqamah time if published. Leave unused pairs blank.</li>
+            <li>On <strong>Services</strong>, add Taraweeh or Tahajjud if you host them. Use one row per prayer and the local date it starts. For example, a Tahajjud that begins at 02:00 after Friday night goes on Saturday.</li>
           </ol>
           <p>Mihrāb calculates sunrise when the mosque’s coordinates and time zone are available. You don’t need to enter it.</p>
         </section>
@@ -157,6 +167,7 @@
             <li>Select <strong>PDF or spreadsheet</strong>, then tap <strong>Choose PDF, XLSX or CSV</strong> and open your file.</li>
             <li>Mihrāb reads <strong>Daily times</strong> in this template. Check the mosque, time zone, dates and prayer times, then tap <strong>Save timetable</strong>.</li>
           </ol>
+          <p>If an older version of Mihrāb doesn’t recognize the translated headings, use the English template.</p>
           <p>If the workbook includes Eid prayers, review each Eid separately. Confirm the date and venues before applying the schedule. To import just the Eid sheet, go to your mosque’s <strong>Details → Announcements &amp; Eid</strong> and tap <strong>Import poster, PDF or Eid workbook</strong>.</p>
         </section>
         <section id="questions">
@@ -171,7 +182,7 @@
             <p>Yes. You can share your daily timetable now. When you confirm the Eid location, update the <strong>Eid</strong> sheet, share the file again and tell your congregation which prayer changed.</p>
           </details>
           <details><summary>Where do we list other congregations?</summary>
-            <p>Use the optional <strong>Services</strong> sheet for extra congregations, such as a second Isha. This sheet is for readers only.</p>
+            <p>On the optional <strong>Services</strong> sheet, choose Tahajjud, Taraweeh or Second Isha, or type another service name. Include the venue if it differs. Readers can review these details without changing their five daily prayers or turning on reminders.</p>
           </details>
           <details><summary>What if a time changes?</summary>
             <p>Replace the file on your website and tell your congregation which dates changed. Anyone who saved the previous file needs to import the new copy.</p>
